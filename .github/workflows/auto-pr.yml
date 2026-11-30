@@ -1,0 +1,21 @@
+name: auto-pr
+on:
+  push:
+    branches: ['feature/model-**']
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          existing=$(gh pr list --repo "${{ github.repository }}" --head "$BRANCH" --base main --json number --jq length)
+          if [ "$existing" = "0" ]; then
+            gh pr create --repo "${{ github.repository }}" --head "$BRANCH" --base main \
+              --title "Model change: $BRANCH" \
+              --body "Opened automatically after a commit from Fabric. Needs one approval."
+          fi
