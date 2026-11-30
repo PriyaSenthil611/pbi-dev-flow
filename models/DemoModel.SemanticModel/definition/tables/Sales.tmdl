@@ -25,6 +25,10 @@ table Sales
 		formatString: 0
 		lineageTag: 50bdc84b-f51b-4f81-9b80-78531e3bdcea
 
+	measure test_parameter = 1
+		formatString: 0
+		lineageTag: d23b4cae-e6c7-409c-9af1-94c3a4316570
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
