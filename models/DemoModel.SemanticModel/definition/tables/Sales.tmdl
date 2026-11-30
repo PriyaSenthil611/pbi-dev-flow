@@ -21,6 +21,10 @@ table Sales
 		formatString: 0
 		lineageTag: de9feef5-57c9-44c2-ab2d-a6b3ef447345
 
+	measure 'Min Sale' = MIN(Sales[Amount])
+		formatString: 0
+		lineageTag: 50bdc84b-f51b-4f81-9b80-78531e3bdcea
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
