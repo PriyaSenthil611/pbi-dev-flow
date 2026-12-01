@@ -29,6 +29,10 @@ table Sales
 		formatString: 0
 		lineageTag: f02bbb12-df93-4a8e-810d-8384bab39264
 
+	measure 'Order Count' = COUNTROWS(Sales)
+		formatString: 0
+		lineageTag: b7a2c7df-82ea-4ef7-887b-5d3aa768d375
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
