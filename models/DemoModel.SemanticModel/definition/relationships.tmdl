@@ -1,4 +1,0 @@
-relationship a26d80e4-cbfc-6292-6d9e-224365fde925
-	fromColumn: Sales.Product
-	toColumn: DimProduct.Product
-
