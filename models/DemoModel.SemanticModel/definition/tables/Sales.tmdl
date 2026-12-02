@@ -37,6 +37,10 @@ table Sales
 		formatString: 0
 		lineageTag: 0dd85e88-90c8-45e9-8168-fc74893fa675
 
+	measure 'Rollback Test' = MIN(Sales[Amount])
+		formatString: 0
+		lineageTag: e0bbef55-d451-4d22-823c-4c6b32d5f0a9
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
