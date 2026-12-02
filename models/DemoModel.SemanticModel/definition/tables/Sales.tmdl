@@ -33,10 +33,6 @@ table Sales
 		formatString: 0
 		lineageTag: a185d68c-bcb2-468c-bd6c-68eb03e87eb4
 
-	measure is_sold = 1
-		formatString: 0
-		lineageTag: 0dd85e88-90c8-45e9-8168-fc74893fa675
-
 	column Date
 		dataType: dateTime
 		formatString: Long Date
