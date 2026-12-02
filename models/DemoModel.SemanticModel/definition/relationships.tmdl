@@ -1,0 +1,6 @@
+relationship 8eca7b88-1131-62a8-ad11-e47d02c8925c
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: DimProduct.Product
+	toColumn: Sales.Product
+
