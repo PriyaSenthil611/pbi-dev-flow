@@ -25,7 +25,7 @@ table Sales
 		formatString: 0
 		lineageTag: 50bdc84b-f51b-4f81-9b80-78531e3bdcea
 
-	measure a = 1
+	measure is_not_sold = 0
 		formatString: 0
 		lineageTag: f02bbb12-df93-4a8e-810d-8384bab39264
 
