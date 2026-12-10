@@ -41,10 +41,6 @@ table Sales
 		formatString: 0
 		lineageTag: e0bbef55-d451-4d22-823c-4c6b32d5f0a9
 
-	measure To_be_deleted = 1
-		formatString: 0
-		lineageTag: c7ccd394-6a33-4721-b8a5-788b1d6dbe0c
-
 	column Date
 		dataType: dateTime
 		formatString: Long Date
