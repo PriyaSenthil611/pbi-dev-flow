@@ -41,6 +41,10 @@ table Sales
 		formatString: 0
 		lineageTag: e0bbef55-d451-4d22-823c-4c6b32d5f0a9
 
+	measure measure = 0
+		formatString: 0
+		lineageTag: e4ebd8e6-7ece-47bb-a720-d88e898e0412
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
