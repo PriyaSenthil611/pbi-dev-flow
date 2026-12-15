@@ -49,6 +49,10 @@ table Sales
 		formatString: 0
 		lineageTag: 1eff157f-dff9-4bc0-b0c4-aed0b61e32e3
 
+	measure is_delivered = 1
+		formatString: 0
+		lineageTag: 3c8ee299-766d-40ab-bc98-fee93cbf8b63
+
 	column Date
 		dataType: dateTime
 		formatString: Long Date
